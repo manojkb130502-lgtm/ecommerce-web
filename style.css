@@ -1,0 +1,613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #dc7171;
+    color: #222;
+}
+
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-body {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+}
+
+
+.login-container {
+
+    width: 380px;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 0, 0, 0.2);
+
+}
+
+
+.login-container h1 {
+
+    text-align: center;
+
+    color: #667eea;
+
+    margin-bottom: 10px;
+
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    color: #777;
+
+    margin-bottom: 30px;
+
+}
+
+
+.login-container label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+
+}
+
+
+.login-container input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+}
+
+
+.login-container button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+.login-container button:hover {
+
+    background: #5568d8;
+
+}
+
+
+#loginMessage {
+
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    height: 70px;
+
+    background: #222;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 7%;
+
+}
+
+
+.logo {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #667eea;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+
+.nav-links button {
+
+    padding: 9px 15px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    min-height: 400px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        ),
+        url(
+        "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+        );
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+.hero h1 {
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero p {
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.hero button {
+
+    padding: 13px 25px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-section {
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+
+#searchInput {
+
+    width: 50%;
+
+    padding: 14px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 25px;
+
+    font-size: 16px;
+
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+#products {
+
+    padding: 30px 7%;
+
+}
+
+
+#products h2 {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 32px;
+
+}
+
+
+.product-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+}
+
+
+.product-card {
+
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0,0,0,0.1);
+
+    padding-bottom: 20px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+}
+
+
+.product-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+.product-card img {
+
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+
+}
+
+
+.product-card h3 {
+
+    margin: 15px 0 10px;
+
+}
+
+
+.price {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #667eea;
+
+    margin-bottom: 15px;
+
+}
+
+
+.product-card button {
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #667eea;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+.product-card button:hover {
+
+    background: #5568d8;
+
+}
+
+
+/* =========================
+   CART
+========================= */
+
+.cart-box {
+
+    position: fixed;
+
+    right: -400px;
+
+    top: 0;
+
+    width: 380px;
+
+    height: 100vh;
+
+    background: white;
+
+    padding: 25px;
+
+    box-shadow:
+        -5px 0 15px
+        rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+
+    z-index: 1000;
+
+    overflow-y: auto;
+
+}
+
+
+.cart-box.show {
+
+    right: 0;
+
+}
+
+
+.cart-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+
+}
+
+
+.cart-header button {
+
+    border: none;
+
+    background: none;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+}
+
+
+.cart-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+
+.cart-item button {
+
+    background: #ff4d4d;
+
+    color: white;
+
+    border: none;
+
+    padding: 5px 8px;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+}
+
+
+.checkout-btn {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 20px;
+
+    background: #667eea;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    background: #222;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 50px;
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+
+    .nav-links {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    #searchInput {
+
+        width: 90%;
+
+    }
+
+
+    .cart-box {
+
+        width: 100%;
+
+    }
+
+}

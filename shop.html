@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TrueShop - Online Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                TrueShop
+            </div>
+
+            <div class="nav-links">
+
+                <a href="#">Home</a>
+                <a href="#products">Products</a>
+
+                <button onclick="showCart()">
+                    🛒 Cart
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button onclick="logout()">
+                    Logout
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>Welcome to TrueShop</h1>
+
+            <p>
+                Find the best products at amazing prices.
+            </p>
+
+            <button onclick="scrollToProducts()">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search -->
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+            onkeyup="searchProducts()"
+        >
+
+    </section>
+
+
+    <!-- Products -->
+
+    <section id="products">
+
+        <h2>Our Products</h2>
+
+        <div class="product-container" id="productContainer">
+
+            <!-- Products added using JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- Cart -->
+
+    <div id="cartBox" class="cart-box">
+
+        <div class="cart-header">
+
+            <h2>Shopping Cart</h2>
+
+            <button onclick="closeCart()">✖</button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <h3>
+            Total:
+            ₹<span id="cartTotal">0</span>
+        </h3>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Checkout
+        </button>
+
+    </div>
+
+
+    <footer>
+
+        <p>© 2026 TrueShop. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
